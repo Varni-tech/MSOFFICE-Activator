@@ -4,4 +4,4 @@ irm https://get.activated.win | iex
 
 2. For Active Your Windows Press Number-1
 
-3. For Active Your MsOffice Press-2
+3. For Active Your MsOffice Press-2 And Follow The Instruction
